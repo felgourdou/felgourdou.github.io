@@ -51,6 +51,11 @@ html {
   background: var(--paper);
 }
 
+html.night-mode {
+  color-scheme: dark;
+  background: #171615;
+}
+
 html.layout-transition-no-root {
   view-transition-name: none;
 }

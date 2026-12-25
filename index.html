@@ -13,7 +13,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/feg-32.png?v=1">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/feg-180.png?v=1">
     <link rel="preload" as="image" href="assets/map/mediterranean-network-map.webp?v=1">
-    <link rel="stylesheet" href="styles.css?v=332">
+    <link rel="stylesheet" href="styles.css?v=334">
   </head>
   <body>
     <script>
@@ -1046,6 +1046,7 @@
       };
 
       const setNightMode = (enabled) => {
+        document.documentElement.classList.toggle("night-mode", enabled);
         document.body.classList.toggle("night-mode", enabled);
         document.body.classList.toggle("day-clouds-active", !enabled);
         visualCanvas?.classList.toggle("day-clouds-active", !enabled);
